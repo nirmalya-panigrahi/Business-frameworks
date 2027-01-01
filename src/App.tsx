@@ -27,6 +27,7 @@ import {
 } from 'lucide-react';
 import { FRAMEWORKS, COLORS } from './constants';
 import { Framework, StickyNote, FrameworkSection } from './types';
+import consultantLineArt from './assets/images/consultant_line_art_1798826786823.jpg';
 
 export default function App() {
   const [selectedFramework, setSelectedFramework] = useState<Framework | null>(null);
@@ -488,15 +489,14 @@ export default function App() {
                       <div className="text-right hidden lg:block shrink-0">
                         <a
                           href="https://nirmalya-panigrahi.github.io/Strategic-consultant/"
-                          target="_blank"
-                          rel="noopener noreferrer"
                           className="group flex flex-col items-center gap-1.5 opacity-30 hover:opacity-95 transition-all duration-300"
                           title="Ask a consultant about this"
                         >
                           <img
-                            src="/assets/aistudio/image_0bd03415.png"
+                            src={consultantLineArt}
                             alt="Ask a consultant about this"
-                            className="w-40 xl:w-48 h-auto object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300"
+                            referrerPolicy="no-referrer"
+                            className="w-32 xl:w-36 h-32 xl:h-36 object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300"
                           />
                           <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 group-hover:text-indigo-600 transition-colors">
                             Ask a consultant about this
@@ -547,16 +547,15 @@ export default function App() {
                     <div className="mt-12 md:mt-24 pt-10 border-t border-slate-100">
                       <a
                         href="https://nirmalya-panigrahi.github.io/Strategic-consultant/"
-                        target="_blank"
-                        rel="noopener noreferrer"
                         className="group flex flex-col sm:flex-row items-center justify-between gap-6 p-6 md:p-8 rounded-3xl border border-slate-200/80 bg-gradient-to-r from-indigo-50/60 via-white to-amber-50/40 hover:border-indigo-300 hover:shadow-[0_24px_48px_-16px_rgba(79,70,229,0.14)] transition-all"
                       >
                         <div className="flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
                           <div className="w-20 h-20 md:w-24 md:h-24 shrink-0 rounded-2xl bg-white border border-slate-100 shadow-sm p-1.5 flex items-center justify-center overflow-hidden group-hover:scale-105 transition-transform">
                             <img
-                              src="/assets/aistudio/image_8a6e40c2.png"
+                              src={consultantLineArt}
                               alt="Strategic Consultant"
-                              className="w-full h-full object-contain"
+                              referrerPolicy="no-referrer"
+                              className="w-full h-full object-contain mix-blend-multiply"
                             />
                           </div>
                           <div className="space-y-1.5">
