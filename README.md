@@ -1,6 +1,6 @@
 # Modern Chanakya
 
-**Modern Chanakya** is a high-fidelity, interactive strategic command center designed for leaders, founders, and consultants. It brings together over 100+ precision-crafted strategic frameworks onto a modern digital canvas.
+**Modern Chanakya** is a high-fidelity, interactive strategic command center designed for leaders, founders, and consultants. It brings together over 100+ precision-crafted strategic frameworks onto a modern digital canvas. It includes a strategy consultant simulator to help in narrowing down to the right framework
 
 ## 🚀 Experience Strategy in High Definition
 
